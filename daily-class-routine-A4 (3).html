@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>সরকারি প্রাথমিক বিদ্যালয় - দৈনিক ক্লাস রুটিন</title>
+  <style>
+    @page { size: A4 landscape; margin: 8mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 12px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", Arial, sans-serif; color: #000; background: #fff; }
+    .head { text-align: center; margin-bottom: 10px; }
+    .head h2 { margin: 0; font-size: 20px; }
+    .head p { margin: 2px 0; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", Arial, sans-serif; }
+    th, td { border: 1px solid #000; padding: 5px 4px; text-align: center; vertical-align: middle; font-size: 10.5px; }
+    th { background: #f1f5f9; font-weight: 700; }
+    td.grade-cell { font-weight: 700; text-align: left; padding-left: 8px; white-space: nowrap; background: #f8fafc; }
+    .subj-badge { font-weight: 700; display: block; }
+    .integrated-pill { display: block; font-size: 8.5px; margin-top: 2px; }
+    .teacher-name { display: block; font-size: 10px; margin-top: 2px; }
+    .note { margin-top: 8px; padding: 6px 8px; border: 1px solid #000; font-size: 10px; }
+    .teacher-note-section { margin-top: 10px; border: 1px solid #000; padding: 8px; }
+    .teacher-note-section h3 { margin: 0 0 6px; font-size: 11.5px; border-bottom: 1px solid #000; padding-bottom: 4px; }
+    .teacher-note-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .teacher-note-item { border: 1px solid #000; padding: 4px 6px; font-size: 9.5px; line-height: 1.35; }
+    .sign { display: flex; justify-content: space-between; margin-top: 28px; padding: 0 24px; font-weight: 700; font-size: 12px; }
+    .bar { text-align: center; margin-bottom: 10px; }
+    .bar button { padding: 10px 18px; font-size: 14px; font-weight: 700; background: #0f766e; color: #fff; border: none; border-radius: 8px; cursor: pointer; }
+    @media print { body { padding: 0; } .bar { display: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="bar"><button type="button" onclick="window.print()">🖨️ প্রিন্ট / PDF সেভ করুন</button></div>
+  <div class="head">
+    <h2>সরকারি প্রাথমিক বিদ্যালয়</h2>
+    <p><strong>দৈনিক ক্লাস রুটিন</strong> — শিক্ষাবর্ষ: ২০২৬ (এক শিফট)</p>
+  </div>
+  <table id="routineTable"><thead><tr><th style="width:155px;">শ্রেণি ও শাখা</th><th>১ম পিরিয়ড</th><th>২য় পিরিয়ড</th><th>৩য় পিরিয়ড</th><th>৪র্থ পিরিয়ড</th><th>৫ম পিরিয়ড</th><th>৬ষ্ঠ পিরিয়ড</th></tr></thead><tbody><tr><td class="grade-cell">প্রাক-প্রাথমিক</td>
+                  <td class="editable-cell " onclick="openEditModal('pre_0_0', 'প্রাক-প্রাথমিক', 1)">
+                    <span class="subj-badge">প্রাক-প্রাথমিক</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১ (প্রাক)</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('pre_0_1', 'প্রাক-প্রাথমিক', 2)">
+                    <span class="subj-badge">প্রাক-প্রাথমিক</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১ (প্রাক)</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('pre_0_2', 'প্রাক-প্রাথমিক', 3)">
+                    <span class="subj-badge">প্রাক-প্রাথমিক</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৭</span>
+                  </td>
+                <td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td></tr><tr><td class="grade-cell">১ম শ্রেণি</td>
+                  <td class="editable-cell " onclick="openEditModal('c1_0_0', '১ম শ্রেণি', 1)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ২</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c1_0_1', '১ম শ্রেণি', 2)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৯</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c1_0_2', '১ম শ্রেণি', 3)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৮</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c1_0_3', '১ম শ্রেণি', 4)">
+                    <span class="subj-badge">সমন্বিত ও সহ-পাঠ্যক্রমিক</span>
+                    <span class="integrated-pill">ধর্মশিক্ষা, শিল্পকলা, সামাজিক বিজ্ঞান ও বিজ্ঞান (সমন্বিত), শারীরিক ও মানসিক স্বাস্থ্য</span>
+                    <span class="teacher-name">সহকারী শিক্ষক ৬</span>
+                  </td>
+                <td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td></tr><tr><td class="grade-cell">২য় শ্রেণি</td>
+                  <td class="editable-cell " onclick="openEditModal('c2_0_0', '২য় শ্রেণি', 1)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৩</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c2_0_1', '২য় শ্রেণি', 2)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১০</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c2_0_2', '২য় শ্রেণি', 3)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৯</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c2_0_3', '২য় শ্রেণি', 4)">
+                    <span class="subj-badge">সমন্বিত ও সহ-পাঠ্যক্রমিক</span>
+                    <span class="integrated-pill">ধর্মশিক্ষা, শিল্পকলা, সামাজিক বিজ্ঞান ও বিজ্ঞান (সমন্বিত), শারীরিক ও মানসিক স্বাস্থ্য</span>
+                    <span class="teacher-name">সহকারী শিক্ষক ৭</span>
+                  </td>
+                <td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td></tr><tr><td class="grade-cell">৩য় শ্রেণি (ক)</td>
+                  <td class="editable-cell " onclick="openEditModal('c3_0_0', '৩য় শ্রেণি (ক)', 1)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৪</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_0_1', '৩য় শ্রেণি (ক)', 2)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১১</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_0_2', '৩য় শ্রেণি (ক)', 3)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১০</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_0_3', '৩য় শ্রেণি (ক)', 4)">
+                    <span class="subj-badge">ধর্মশিক্ষা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৮</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_0_4', '৩য় শ্রেণি (ক)', 5)">
+                    <span class="subj-badge">বাওবি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৩</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_0_5', '৩য় শ্রেণি (ক)', 6)">
+                    <span class="subj-badge">বিজ্ঞান</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৯</span>
+                  </td>
+                </tr><tr><td class="grade-cell">৩য় শ্রেণি (খ)</td>
+                  <td class="editable-cell " onclick="openEditModal('c3_1_0', '৩য় শ্রেণি (খ)', 1)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৫</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_1_1', '৩য় শ্রেণি (খ)', 2)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ২</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_1_2', '৩য় শ্রেণি (খ)', 3)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১১</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_1_3', '৩য় শ্রেণি (খ)', 4)">
+                    <span class="subj-badge">ধর্মশিক্ষা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৯</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_1_4', '৩য় শ্রেণি (খ)', 5)">
+                    <span class="subj-badge">বাওবি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৪</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c3_1_5', '৩য় শ্রেণি (খ)', 6)">
+                    <span class="subj-badge">বিজ্ঞান</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১০</span>
+                  </td>
+                </tr><tr><td class="grade-cell">৪র্থ শ্রেণি (ক)</td>
+                  <td class="editable-cell " onclick="openEditModal('c4_0_0', '৪র্থ শ্রেণি (ক)', 1)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৬</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_0_1', '৪র্থ শ্রেণি (ক)', 2)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৩</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_0_2', '৪র্থ শ্রেণি (ক)', 3)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ২</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_0_3', '৪র্থ শ্রেণি (ক)', 4)">
+                    <span class="subj-badge">বিজ্ঞান</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১০</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_0_4', '৪র্থ শ্রেণি (ক)', 5)">
+                    <span class="subj-badge">বাওবি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৫</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_0_5', '৪র্থ শ্রেণি (ক)', 6)">
+                    <span class="subj-badge">ধর্মশিক্ষা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১১</span>
+                  </td>
+                </tr><tr><td class="grade-cell">৪র্থ শ্রেণি (খ)</td>
+                  <td class="editable-cell " onclick="openEditModal('c4_1_0', '৪র্থ শ্রেণি (খ)', 1)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৭</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_1_1', '৪র্থ শ্রেণি (খ)', 2)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৪</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_1_2', '৪র্থ শ্রেণি (খ)', 3)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৩</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_1_3', '৪র্থ শ্রেণি (খ)', 4)">
+                    <span class="subj-badge">বিজ্ঞান</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১১</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_1_4', '৪র্থ শ্রেণি (খ)', 5)">
+                    <span class="subj-badge">বাওবি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৬</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c4_1_5', '৪র্থ শ্রেণি (খ)', 6)">
+                    <span class="subj-badge">ধর্মশিক্ষা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১ (প্রাক)</span>
+                  </td>
+                </tr><tr><td class="grade-cell">৫ম শ্রেণি (ক)</td>
+                  <td class="editable-cell " onclick="openEditModal('c5_0_0', '৫ম শ্রেণি (ক)', 1)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৮</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_0_1', '৫ম শ্রেণি (ক)', 2)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৫</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_0_2', '৫ম শ্রেণি (ক)', 3)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৪</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_0_3', '৫ম শ্রেণি (ক)', 4)">
+                    <span class="subj-badge">বাওবি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ১ (প্রাক)</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_0_4', '৫ম শ্রেণি (ক)', 5)">
+                    <span class="subj-badge">বিজ্ঞান</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৭</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_0_5', '৫ম শ্রেণি (ক)', 6)">
+                    <span class="subj-badge">ধর্মশিক্ষা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ২</span>
+                  </td>
+                </tr><tr><td class="grade-cell">৫ম শ্রেণি (খ)</td>
+                  <td class="editable-cell " onclick="openEditModal('c5_1_0', '৫ম শ্রেণি (খ)', 1)">
+                    <span class="subj-badge">বাংলা</span>
+                    
+                    <span class="teacher-name">প্রধান শিক্ষক</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_1_1', '৫ম শ্রেণি (খ)', 2)">
+                    <span class="subj-badge">ইংরেজি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৬</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_1_2', '৫ম শ্রেণি (খ)', 3)">
+                    <span class="subj-badge">গণিত</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৫</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_1_3', '৫ম শ্রেণি (খ)', 4)">
+                    <span class="subj-badge">ধর্মশিক্ষা</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ২</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_1_4', '৫ম শ্রেণি (খ)', 5)">
+                    <span class="subj-badge">বাওবি</span>
+                    
+                    <span class="teacher-name">সহকারী শিক্ষক ৮</span>
+                  </td>
+                
+                  <td class="editable-cell " onclick="openEditModal('c5_1_5', '৫ম শ্রেণি (খ)', 6)">
+                    <span class="subj-badge">বিজ্ঞান</span>
+                    
+                    <span class="teacher-name">প্রধান শিক্ষক</span>
+                  </td>
+                </tr></tbody></table>
+  <div class="note"><strong>১ম–২য় শ্রেণির ৪র্থ পিরিয়ড (সমন্বিত ও সহ-পাঠ্যক্রমিক বিষয়):</strong> ধর্মশিক্ষা, শিল্পকলা, সামাজিক বিজ্ঞান ও বিজ্ঞান (সমন্বিত), শারীরিক ও মানসিক স্বাস্থ্য।</div>
+  <div id="teacherNoteSection" class="teacher-note-section routine-font-scope">
+        <h3>শিক্ষকভিত্তিক পিরিয়ড ও শ্রেণি নোট</h3>
+        <ul id="teacherNoteList" class="teacher-note-list">
+            <li class="teacher-note-item">
+              <strong>প্রধান শিক্ষক</strong> (মোট: ২টি ক্লাস) — ১ম পিরিয়ড: ৫ম শ্রেণি (খ) (বাংলা), ৬ষ্ঠ পিরিয়ড: ৫ম শ্রেণি (খ) (বিজ্ঞান)।
+              <span style="color:#475569;"> [বিরতি: ২য়, ৩য়, ৪র্থ, ৫ম]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ১ (প্রাক)</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: প্রাক-প্রাথমিক (প্রাক-প্রাথমিক), ২য় পিরিয়ড: প্রাক-প্রাথমিক (প্রাক-প্রাথমিক), ৪র্থ পিরিয়ড: ৫ম শ্রেণি (ক) (বাওবি), ৬ষ্ঠ পিরিয়ড: ৪র্থ শ্রেণি (খ) (ধর্মশিক্ষা)।
+              <span style="color:#475569;"> [বিরতি: ৩য়, ৫ম]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ২</strong> (মোট: ৫টি ক্লাস) — ১ম পিরিয়ড: ১ম শ্রেণি (ইংরেজি), ২য় পিরিয়ড: ৩য় শ্রেণি (খ) (বাংলা), ৩য় পিরিয়ড: ৪র্থ শ্রেণি (ক) (বাংলা), ৪র্থ পিরিয়ড: ৫ম শ্রেণি (খ) (ধর্মশিক্ষা), ৬ষ্ঠ পিরিয়ড: ৫ম শ্রেণি (ক) (ধর্মশিক্ষা)।
+              <span style="color:#475569;"> [বিরতি: ৫ম]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৩</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: ২য় শ্রেণি (বাংলা), ২য় পিরিয়ড: ৪র্থ শ্রেণি (ক) (গণিত), ৩য় পিরিয়ড: ৪র্থ শ্রেণি (খ) (গণিত), ৫ম পিরিয়ড: ৩য় শ্রেণি (ক) (বাওবি)।
+              <span style="color:#475569;"> [বিরতি: ৪র্থ, ৬ষ্ঠ]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৪</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: ৩য় শ্রেণি (ক) (বাংলা), ২য় পিরিয়ড: ৪র্থ শ্রেণি (খ) (বাংলা), ৩য় পিরিয়ড: ৫ম শ্রেণি (ক) (গণিত), ৫ম পিরিয়ড: ৩য় শ্রেণি (খ) (বাওবি)।
+              <span style="color:#475569;"> [বিরতি: ৪র্থ, ৬ষ্ঠ]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৫</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: ৩য় শ্রেণি (খ) (গণিত), ২য় পিরিয়ড: ৫ম শ্রেণি (ক) (বাংলা), ৩য় পিরিয়ড: ৫ম শ্রেণি (খ) (গণিত), ৫ম পিরিয়ড: ৪র্থ শ্রেণি (ক) (বাওবি)।
+              <span style="color:#475569;"> [বিরতি: ৪র্থ, ৬ষ্ঠ]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৬</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: ৪র্থ শ্রেণি (ক) (ইংরেজি), ২য় পিরিয়ড: ৫ম শ্রেণি (খ) (ইংরেজি), ৪র্থ পিরিয়ড: ১ম শ্রেণি (সমন্বিত ও সহ-পাঠ্যক্রমিক), ৫ম পিরিয়ড: ৪র্থ শ্রেণি (খ) (বাওবি)।
+              <span style="color:#475569;"> [বিরতি: ৩য়, ৬ষ্ঠ]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৭</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: ৪র্থ শ্রেণি (খ) (ইংরেজি), ৩য় পিরিয়ড: প্রাক-প্রাথমিক (প্রাক-প্রাথমিক), ৪র্থ পিরিয়ড: ২য় শ্রেণি (সমন্বিত ও সহ-পাঠ্যক্রমিক), ৫ম পিরিয়ড: ৫ম শ্রেণি (ক) (বিজ্ঞান)।
+              <span style="color:#475569;"> [বিরতি: ২য়, ৬ষ্ঠ]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৮</strong> (মোট: ৪টি ক্লাস) — ১ম পিরিয়ড: ৫ম শ্রেণি (ক) (ইংরেজি), ৩য় পিরিয়ড: ১ম শ্রেণি (গণিত), ৪র্থ পিরিয়ড: ৩য় শ্রেণি (ক) (ধর্মশিক্ষা), ৫ম পিরিয়ড: ৫ম শ্রেণি (খ) (বাওবি)।
+              <span style="color:#475569;"> [বিরতি: ২য়, ৬ষ্ঠ]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ৯</strong> (মোট: ৪টি ক্লাস) — ২য় পিরিয়ড: ১ম শ্রেণি (বাংলা), ৩য় পিরিয়ড: ২য় শ্রেণি (গণিত), ৪র্থ পিরিয়ড: ৩য় শ্রেণি (খ) (ধর্মশিক্ষা), ৬ষ্ঠ পিরিয়ড: ৩য় শ্রেণি (ক) (বিজ্ঞান)।
+              <span style="color:#475569;"> [বিরতি: ১ম, ৫ম]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ১০</strong> (মোট: ৪টি ক্লাস) — ২য় পিরিয়ড: ২য় শ্রেণি (ইংরেজি), ৩য় পিরিয়ড: ৩য় শ্রেণি (ক) (গণিত), ৪র্থ পিরিয়ড: ৪র্থ শ্রেণি (ক) (বিজ্ঞান), ৬ষ্ঠ পিরিয়ড: ৩য় শ্রেণি (খ) (বিজ্ঞান)।
+              <span style="color:#475569;"> [বিরতি: ১ম, ৫ম]</span>
+            </li>
+          
+            <li class="teacher-note-item">
+              <strong>সহকারী শিক্ষক ১১</strong> (মোট: ৪টি ক্লাস) — ২য় পিরিয়ড: ৩য় শ্রেণি (ক) (ইংরেজি), ৩য় পিরিয়ড: ৩য় শ্রেণি (খ) (ইংরেজি), ৪র্থ পিরিয়ড: ৪র্থ শ্রেণি (খ) (বিজ্ঞান), ৬ষ্ঠ পিরিয়ড: ৪র্থ শ্রেণি (ক) (ধর্মশিক্ষা)।
+              <span style="color:#475569;"> [বিরতি: ১ম, ৫ম]</span>
+            </li>
+          </ul>
+      </div>
+  <div class="sign"><div>রুটিন প্রস্তুতকারক</div><div>প্রধান শিক্ষকের স্বাক্ষর ও সিল</div></div>
+  <script>window.onload = function(){ setTimeout(function(){ try{ window.print(); }catch(e){} }, 300); };</script>
+</body>
+</html>
